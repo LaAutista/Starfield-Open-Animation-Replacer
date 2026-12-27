@@ -1,0 +1,12 @@
+{
+  "name": "Workshop - Keep combat stance",
+  "priority": 200,
+  "starfield": {
+    "schema": 1, "view": 3,
+    "group": {"pluginName":"SFOARWorkshop.esm","formID":"0xA02"},
+    "keyword": null
+  },
+  "conditions": [
+    {"condition":"IsInCombat"}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Workshop - Talking idle",
+  "description": "The left robot gestures when calm. Disable this rule to keep the base idle.",
+  "priority": 100,
+  "disabled": false,
+  "starfield": {
+    "schema": 1,
+    "view": 3,
+    "group": {"pluginName":"SFOARWorkshop.esm", "formID":"0xA02"},
+    "keyword": {"pluginName":"SFOARWorkshop.esm", "formID":"0xA00"}
+  },
+  "conditions": [
+    {"condition":"IsForm", "Form":{"pluginName":"SFOARWorkshop.esm","formID":"0x903"}},
+    {"condition":"IsActorBase", "Form":{"pluginName":"SFOARWorkshop.esm","formID":"0x900"}},
+    {"condition":"IsRace", "Form":{"pluginName":"SFOARWorkshop.esm","formID":"0x904"}},
+    {"condition":"IsThirdPerson"}
+  ]
+}
