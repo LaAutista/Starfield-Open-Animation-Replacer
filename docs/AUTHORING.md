@@ -2,6 +2,8 @@
 
 SFOAR makes a **per-reference choice between registered Starfield animation sets**. A pack supplies the graph, native motions, selection keywords, participating references and rules. The native layer evaluates the conditions. Starfield owns the animation state, blending, timing and playback.
 
+Use [the two pack checkers](CHECKING.md) to verify the master, rules and registered archive paths before your first game test.
+
 ## Build a participating actor
 
 1. Author a **full master**. Keep the original RACE subgraph, skeleton and baseline registration. Give the alternate a unique normal KYWD and add that key to an exclusive FLST of 1–64 entries. Reserve these keys for this pack. Do not put them on the NPC base or another alias. Each activation can hold one key from the list.

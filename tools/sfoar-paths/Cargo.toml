@@ -1,0 +1,12 @@
+[package]
+name = "sfoar-paths"
+version = "0.4.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+miniz_oxide = "=0.8.9"
+roxmltree = "=0.21.2"
+
+[profile.release]
+strip = true

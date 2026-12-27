@@ -1,0 +1,12 @@
+[package]
+name = "sfoar-check"
+version = "0.4.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+sfoar-rules = { path = "../../engine" }
+miniz_oxide = "=0.8.9"
+
+[profile.release]
+strip = true

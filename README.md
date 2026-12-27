@@ -1,6 +1,6 @@
 ![Starfield Open Animation Replacer](docs/art/wordmark.svg)
 
-[Build the plugin](docs/BUILD.md) · [Create a pack](docs/AUTHORING.md) · [Example rules](examples/rules/SFOAR/Workshop) · [Porting guide](docs/PORTING.md)
+[Build the plugin](docs/BUILD.md) · [Create a pack](docs/AUTHORING.md) · [Check a pack](docs/CHECKING.md) · [Example rules](examples/rules/SFOAR/Workshop) · [Porting guide](docs/PORTING.md)
 
 **Starfield Open Animation Replacer (SFOAR)** is an SFSE plugin that lets mod authors change an individual actor’s animation set using JSON rules. Two actors can share a base, race and skeleton while performing different idles.
 
